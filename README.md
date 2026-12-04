@@ -17,7 +17,9 @@ Bad rust code but a little better.
 ## 2024
 
 \> Okay [gleam](https://gleam.run) code.
+
 \> Look inside.
+
 \> It's bad code.
 
 (btw check out gleam it's a cool language)
